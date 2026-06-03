@@ -29,7 +29,7 @@
             justify-content: center;
             position: relative;
             overflow: hidden;
-            background: var(--color-bg);
+            background: #000000;
             padding-top: 80px;
         }
 
@@ -43,13 +43,15 @@
             font-size: clamp(3.5rem, 8vw, 7rem);
             line-height: 0.9;
             margin-bottom: var(--s-24);
-            font-weight: 900;
+            font-weight: 500;
+            color: #FFFFFF;
         }
 
         .hero-subtitle {
             font-size: clamp(1.1rem, 2vw, 1.5rem);
-            color: var(--color-text-muted);
+            color: rgba(255, 255, 255, 0.7);
             margin-bottom: var(--s-48);
+            font-weight: 450;
         }
 
         .hero-btns {
@@ -223,7 +225,7 @@
             content: '';
             position: absolute;
             inset: 0;
-            background: radial-gradient(ellipse at center, transparent 20%, var(--color-bg) 80%);
+            background: radial-gradient(ellipse at center, transparent 20%, #000000 80%);
             z-index: 1;
             pointer-events: none;
         }
@@ -235,6 +237,15 @@
 
         .hero-content {
             z-index: 3;
+        }
+
+        /* Navbar transparent state style overrides for dark hero */
+        @media (min-width: 1025px) {
+            .navbar:not(.scrolled) .logo,
+            .navbar:not(.scrolled) .nav-link,
+            .navbar:not(.scrolled) .icon-btn {
+                color: #FFFFFF !important;
+            }
         }
     </style>
 </head>
@@ -626,7 +637,7 @@
                     <p style="font-style: italic; margin-bottom: var(--s-24);">"Absolutely mind-blowing! The artists at
                         TwistCraft didn't just make balloons; they performed magic. Our guests mesmerized."
                     </p>
-                    <h5 style="font-family: var(--font-body); font-weight: 700;">Sarah & James</h5>
+                    <h5 style="font-family: var(--font-body); font-weight: 500;">Sarah & James</h5>
                     <span style="font-size: 0.85rem; color: var(--color-text-muted);">Wedding Event</span>
                 </div>
                 <!-- Testimonial 2 -->
@@ -638,7 +649,7 @@
                     </div>
                     <p style="font-style: italic; margin-bottom: var(--s-24);">"The highlight of our corporate brand
                         activation. They managed to twist our company logo in under 2 minutes! Remarkable."</p>
-                    <h5 style="font-family: var(--font-body); font-weight: 700;">TechCorp Global</h5>
+                    <h5 style="font-family: var(--font-body); font-weight: 500;">TechCorp Global</h5>
                     <span style="font-size: 0.85rem; color: var(--color-text-muted);">Corporate Event</span>
                 </div>
             </div>
@@ -646,11 +657,13 @@
     </section>
 
     <!-- CTA Banner -->
-    <section class="container">
-        <div class="cta-banner">
-            <h2>Ready to Twist Your Event?</h2>
-            <p>Book your professional balloon artist today and make your celebration unforgettable.</p>
-            <a href="booking.html" class="btn btn-primary">Book Online Now</a>
+    <section>
+        <div class="container">
+            <div class="cta-banner">
+                <h2>Ready to Twist Your Event?</h2>
+                <p>Book your professional balloon artist today and make your celebration unforgettable.</p>
+                <a href="booking.html" class="btn btn-primary">Book Online Now</a>
+            </div>
         </div>
     </section>
 

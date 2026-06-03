@@ -25,6 +25,7 @@
             background: var(--color-text);
             color: var(--color-bg);
             padding: var(--s-48) 0;
+            margin-top: var(--s-32);
             margin-bottom: var(--s-96);
             border-radius: var(--radius);
         }
@@ -60,6 +61,13 @@
         .workshop-card:hover {
             transform: scale(1.02);
             box-shadow: var(--shadow);
+        }
+
+        .workshop-info {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
         }
 
         .workshop-date {
@@ -208,8 +216,9 @@
         </div>
     </header>
 
-    <section class="container">
-        <!-- Countdown -->
+    <section>
+        <div class="container">
+            <!-- Countdown -->
         <div class="countdown-banner">
             <h2>Next Masterclass Starts In:</h2>
             <div class="countdown-grid" id="countdown">
@@ -281,11 +290,13 @@
                 <a href="booking.html" class="btn btn-primary">Register</a>
             </div>
         </div>
+        </div>
     </section>
 
     <!-- Academy Life -->
-    <section class="container">
-        <span class="section-subtitle">Life at TwistCraft</span>
+    <section>
+        <div class="container">
+            <span class="section-subtitle">Life at TwistCraft</span>
         <h2 class="section-title" style="margin-bottom: var(--s-16);">Academy Life</h2>
         <p class="section-desc" style="margin-bottom: var(--s-64);">Step inside our workshops — where beginners become
             artists and artists become masters.</p>
@@ -352,6 +363,7 @@
                 </div>
             </div>
 
+        </div>
         </div>
     </section>
 

@@ -81,6 +81,7 @@ h6 {
     font-family: var(--font-display);
     line-height: 1.2;
     text-align: center;
+    font-weight: 500;
 }
 
 p {
@@ -88,6 +89,7 @@ p {
     max-width: 700px;
     margin-left: auto;
     margin-right: auto;
+    font-weight: 400;
 }
 
 a {
@@ -139,12 +141,14 @@ section {
     margin-bottom: var(--s-8);
     display: block;
     text-align: center;
+    font-weight: 500;
 }
 
 .section-desc {
     color: var(--color-text-muted);
     font-size: 1.1rem;
     margin-bottom: var(--s-48);
+    font-weight: 450;
 }
 
 /* Buttons */
@@ -237,6 +241,11 @@ section {
     font-size: 1.5rem;
     font-weight: 800;
     color: var(--color-text);
+    text-decoration: none;
+}
+
+.logo:hover {
+    text-decoration: none;
 }
 
 .logo-icon {
@@ -417,7 +426,7 @@ section {
     text-align: left;
     margin-bottom: var(--s-24);
     font-family: var(--font-body);
-    font-weight: 700;
+    font-weight: 500;
     text-transform: uppercase;
     letter-spacing: 1px;
     font-size: 0.9rem;
@@ -527,6 +536,16 @@ section {
 
 /* Breakpoints */
 @media (max-width: 1024px) {
+    .navbar {
+        background-color: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(16px);
+        border-bottom: 1px solid var(--color-border);
+        padding: var(--s-16) 0;
+    }
+
+    [data-theme="dark"] .navbar {
+        background-color: rgba(0, 0, 0, 0.85);
+    }
 
     .nav-links,
     .nav-actions .icon-btn:not(.hamburger),
@@ -856,4 +875,20 @@ section {
 [dir="rtl"] .back-to-top {
     right: auto;
     left: 30px;
+}
+
+/* Password input and toggle overrides for LTR/RTL */
+.form-group input[type="password"] {
+    padding-right: 45px;
+}
+
+[dir="rtl"] .form-group input[type="password"] {
+    padding-right: 20px !important;
+    padding-left: 45px !important;
+}
+
+[dir="rtl"] #toggle-password,
+[dir="rtl"] #toggle-confirm-password {
+    right: auto !important;
+    left: 15px !important;
 }
